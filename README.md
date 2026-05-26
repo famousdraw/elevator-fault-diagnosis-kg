@@ -1,1 +1,0 @@
-"# elevator-fault-diagnosis-kg" 
